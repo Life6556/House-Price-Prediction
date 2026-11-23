@@ -1,5 +1,0 @@
-2026-11-23 16:53:05,767-21-root - INFO - Data ingestion initiated
-2026-11-23 16:53:05,888-24-root - INFO - Read dataset as DataFrame
-2026-11-23 16:53:05,903-29-root - INFO - raw data saved successfully
-2026-11-23 16:53:05,924-32-root - INFO - train test splited
-2026-11-23 16:53:05,936-37-root - INFO - data ingestion completed
