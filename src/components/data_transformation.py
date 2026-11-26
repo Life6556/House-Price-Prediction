@@ -17,7 +17,7 @@ from src.utils import save_object
 class DataTranformationConfig:
     preprocessor_path=os.path.join('artifacts','preprocessor.pkl')
 
-class DataTranformation:
+class DataTransformation:
     def __init__(self):
         self.data_transformation_config=DataTranformationConfig()
 
@@ -90,7 +90,7 @@ class DataTranformation:
 if __name__=="__main__":
     obj=DataIngestion()
     train_data_path,test_data_path=obj.initiateDataIngestion()
-    dt=DataTranformation()
+    dt=DataTransformation()
     preprocessor=dt.get_dataTranformer_obj()
     tranformed_train,test=dt.initiate_data_tranformation(train_data_path,test_data_path)
 
