@@ -183,8 +183,9 @@ if submitted:
             f"""
             <div class="result-card">
                 <div class="result-label">Predicted House Price</div>
-                <div class="result-price">{predicted_price:,.2f}</div>
-            </div>
+                <div class="result-price">
+                    ৳ {predicted_price:,.2f}
+                </div>
             """,
             unsafe_allow_html=True,
         )
