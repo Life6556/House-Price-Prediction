@@ -1,3 +1,4 @@
+
 pandas
 numpy
 seaborn
@@ -5,7 +6,8 @@ scikit-learn
 matplotlib
 xgboost
 dill
-pickle
 streamlit
+-e .
+
 
 -e .
