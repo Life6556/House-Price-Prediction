@@ -11,7 +11,7 @@ class PredictPipeline:
     def predict(self,input_df):
         try:
             model_path=os.path.join("artifacts","model.pkl")
-            preprocessor_path=os.path.join('artifacts','processor.pkl')
+            preprocessor_path=os.path.join('artifacts','preprocessor.pkl')
             model=load_object(model_path)
             preprocessor=load_object(preprocessor_path)
             transformed_input_data=preprocessor.transform(input_df)
@@ -74,6 +74,3 @@ class CustomData:
             logging.exception("an error occured")
             raise CustomException(e,sys)
 
-        
-c=CustomData(23.3,3,3,3,3,33,3,3,3,3,33,3)
-print(c.get_input_data_as_dataFrame())

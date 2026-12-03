@@ -85,9 +85,5 @@ class ModelTrainer:
         return best_score
 
 
-m=ModelTrainer()
-dt=DataTransformation()
-train_arr,test_arr=dt.initiate_data_tranformation(r'artifacts\train_data.csv',r'artifacts\test_data.csv')
-score=m.initiate_model_traing(train_arr,test_arr)
-print(score)
+
         

@@ -1,5 +1,16 @@
+# Virtual environment
 venv/
-# Python cache
+.env
+
+# Python
 __pycache__/
 *.py[cod]
-logs
+
+# Logs
+logs/
+
+# IDE
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/

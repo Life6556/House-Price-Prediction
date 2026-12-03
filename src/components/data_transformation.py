@@ -87,11 +87,3 @@ class DataTransformation:
 
 
 
-if __name__=="__main__":
-    obj=DataIngestion()
-    train_data_path,test_data_path=obj.initiateDataIngestion()
-    dt=DataTransformation()
-    preprocessor=dt.get_dataTranformer_obj()
-    tranformed_train,test=dt.initiate_data_tranformation(train_data_path,test_data_path)
-
-    print(len(tranformed_train))
